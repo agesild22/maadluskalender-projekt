@@ -1,0 +1,65 @@
+import json
+from datetime import datetime
+
+with open("calender-2028.json", "r", encoding="utf-8") as fail:
+    andmed = json.load(fail)
+
+KUUD = ["jaan", "veebr", "märts", "apr", "mai", "juuni",
+        "juuli", "aug", "sept", "okt", "nov", "dets"]
+
+
+def parsi(tekst):
+    return datetime.fromisoformat(tekst[:10])
+
+
+def toimumisaeg(algus_tekst, lopp_tekst):
+    algus, lopp = parsi(algus_tekst), parsi(lopp_tekst)
+    a_kuu = KUUD[algus.month - 1]
+    l_kuu = KUUD[lopp.month - 1]
+    if algus == lopp:
+        return f"{algus.day}. {a_kuu}"
+    if algus.month == lopp.month:
+        return f"{algus.day}. - {lopp.day}. {l_kuu}"
+    return f"{algus.day}. {a_kuu} - {lopp.day}. {l_kuu}"
+
+
+def on_euroopas(sundmus):
+# 1. tingimus: vähemalt ühe sündmuse continent on Europe
+    return any(
+        l["country"]["continent"]["name"] == "Europe"
+        for l in sundmus["location"]["city"]
+    )
+
+
+def sobiv_nimi(sundmus):
+# 2. tingimus: nimes on World või European
+    nimi = sundmus["title"].lower()
+    return "world" in nimi or "european" in nimi
+
+
+def koosta(sundmus):
+    linnad = sundmus["location"]["city"]
+    if linnad:
+        asukoht = "; ".join(f"{l['name']}, {l['country']['name']}" for l in linnad)
+    else:
+        asukoht = "Asukoht määramata"
+
+    return {
+        sundmus["title"]: {
+            "aeg": toimumisaeg(sundmus["date"]["start"], sundmus["date"]["end"]),
+            "asukoht": asukoht,
+            "liik": ", ".join(sundmus["sport"]),
+        }
+    }
+
+
+valitud = [s for s in andmed["json"] if on_euroopas(s) or sobiv_nimi(s)]
+valitud.sort(key=lambda s: s["date"]["start"])  # ISO-kuupäevad sorteeruvad tähestikuliselt õigesti
+
+sundmused = [koosta(s) for s in valitud]
+
+# -- See osa on ainult kontrollimiseks välja prinditud, hiljem võib eemaldada
+for yksus in sundmused:
+    for nimi, info in yksus.items():
+        print(f"{info['aeg']} | {nimi} | {info['asukoht']} | {info['liik']}")
+# -- kontrolli osa lõpp

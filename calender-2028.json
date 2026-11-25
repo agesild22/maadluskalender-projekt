@@ -1,0 +1,1463 @@
+{
+    "json": [
+        {
+            "type": "node--event",
+            "id": "a279a2e4-0058-44cb-bfd3-aa5ec4d97423",
+            "nid": 14475,
+            "title": "1st Ranking Series",
+            "slug": "1st-ranking-series-0",
+            "teasing": "",
+            "date": {
+                "start": "2028-01-17T00:00:00.000Z",
+                "end": "2028-01-23T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Zagreb",
+                        "country": {
+                            "name": "Croatia",
+                            "ioc_code": "CRO",
+                            "iso_code": "CRO",
+                            "flag": "CRO",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        },
+                        "cover": {
+                            "type": "media--image",
+                            "image": {
+                                "type": "file--image",
+                                "url": {
+                                    "max_2600_16_9": "https://cdn.uww.org/styles/max_2600_16_9/public/2025-08/zagreb.jpg?itok=U2DY8EQy",
+                                    "max_2600_3_2": "https://cdn.uww.org/styles/max_2600_3_2/public/2025-08/zagreb.jpg?itok=9NM-TIBN",
+                                    "large_square": "https://cdn.uww.org/styles/large_square/public/2025-08/zagreb.jpg?h=9913a5be&itok=lczhWTPG",
+                                    "max_1300x1300": "https://cdn.uww.org/styles/max_1300x1300/public/2025-08/zagreb.jpg?itok=Eltz17WO",
+                                    "max_1300_16_9": "https://cdn.uww.org/styles/max_1300_16_9/public/2025-08/zagreb.jpg?itok=GuWmbgXV",
+                                    "max_1300_19_9": "https://cdn.uww.org/styles/max_1300_19_9/public/2025-08/zagreb.jpg?itok=izj-fftC",
+                                    "max_1300_2_3": "https://cdn.uww.org/styles/max_1300_2_3/public/2025-08/zagreb.jpg?itok=EmRTTtVn",
+                                    "max_1300_3_2": "https://cdn.uww.org/styles/max_1300_3_2/public/2025-08/zagreb.jpg?itok=CaAeFnrf",
+                                    "max_1300_3_4": "https://cdn.uww.org/styles/max_1300_3_4/public/2025-08/zagreb.jpg?itok=xNIIClJ3",
+                                    "max_1300_4_5": "https://cdn.uww.org/styles/max_1300_4_5/public/2025-08/zagreb.jpg?itok=aKpb_UT0",
+                                    "max_1300_9_16": "https://cdn.uww.org/styles/max_1300_9_16/public/2025-08/zagreb.jpg?h=c141059e&itok=PKFICq-g",
+                                    "max_2600x2600": "https://cdn.uww.org/styles/max_2600x2600/public/2025-08/zagreb.jpg?itok=uT31xnDS",
+                                    "max_2600_19_9": "https://cdn.uww.org/styles/max_2600_19_9/public/2025-08/zagreb.jpg?itok=W9Gtqs60",
+                                    "max_2600_2_3": "https://cdn.uww.org/styles/max_2600_2_3/public/2025-08/zagreb.jpg?itok=iJk_T-hd",
+                                    "max_2600_3_4": "https://cdn.uww.org/styles/max_2600_3_4/public/2025-08/zagreb.jpg?itok=iYlRXyk2",
+                                    "max_2600_4_5": "https://cdn.uww.org/styles/max_2600_4_5/public/2025-08/zagreb.jpg?itok=iB2h9RlV",
+                                    "max_2600_9_16": "https://cdn.uww.org/styles/max_2600_9_16/public/2025-08/zagreb.jpg?h=c141059e&itok=hWtBO_n9",
+                                    "max_325x325": "https://cdn.uww.org/styles/max_325x325/public/2025-08/zagreb.jpg?itok=edUSK2L-",
+                                    "max_325_16_9": "https://cdn.uww.org/styles/max_325_16_9/public/2025-08/zagreb.jpg?itok=sHsYOkQb",
+                                    "max_325_19_9": "https://cdn.uww.org/styles/max_325_19_9/public/2025-08/zagreb.jpg?itok=rIXlrqb_",
+                                    "max_325_2_3": "https://cdn.uww.org/styles/max_325_2_3/public/2025-08/zagreb.jpg?itok=oFtB2WYc",
+                                    "max_325_3_2": "https://cdn.uww.org/styles/max_325_3_2/public/2025-08/zagreb.jpg?itok=2GIV914s",
+                                    "max_325_3_4": "https://cdn.uww.org/styles/max_325_3_4/public/2025-08/zagreb.jpg?itok=BY_9Hqk7",
+                                    "max_325_4_5": "https://cdn.uww.org/styles/max_325_4_5/public/2025-08/zagreb.jpg?itok=gpmhkEuk",
+                                    "max_325_9_16": "https://cdn.uww.org/styles/max_325_9_16/public/2025-08/zagreb.jpg?h=c141059e&itok=c0j85fjF",
+                                    "max_650x650": "https://cdn.uww.org/styles/max_650x650/public/2025-08/zagreb.jpg?itok=tEmv8OTJ",
+                                    "max_650_16_9": "https://cdn.uww.org/styles/max_650_16_9/public/2025-08/zagreb.jpg?itok=73mr5rSs",
+                                    "max_650_19_9": "https://cdn.uww.org/styles/max_650_19_9/public/2025-08/zagreb.jpg?itok=KEanFfIb",
+                                    "max_650_2_3": "https://cdn.uww.org/styles/max_650_2_3/public/2025-08/zagreb.jpg?itok=JmefwVCg",
+                                    "max_650_3_2": "https://cdn.uww.org/styles/max_650_3_2/public/2025-08/zagreb.jpg?itok=QqflTJPj",
+                                    "max_650_3_4": "https://cdn.uww.org/styles/max_650_3_4/public/2025-08/zagreb.jpg?itok=LV9gKdFE",
+                                    "max_650_4_5": "https://cdn.uww.org/styles/max_650_4_5/public/2025-08/zagreb.jpg?itok=q1KeNXOQ",
+                                    "max_650_9_16": "https://cdn.uww.org/styles/max_650_9_16/public/2025-08/zagreb.jpg?h=c141059e&itok=n9-Venjr",
+                                    "thumbnail_square": "https://cdn.uww.org/styles/thumbnail_square/public/2025-08/zagreb.jpg?h=9913a5be&itok=Lvm06kf7"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "ranking-series",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "ranking-series",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "f7e72660-adcf-4587-b81f-5eb5a637d5e6",
+            "nid": 14476,
+            "title": "Senior, U20 & U17 Oceania Championships",
+            "slug": "senior-u20-u17-oceania-championships",
+            "teasing": "",
+            "date": {
+                "start": "2028-02-18T00:00:00.000Z",
+                "end": "2028-02-20T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Tafuna",
+                        "country": {
+                            "name": "American Samoa",
+                            "ioc_code": "ASA",
+                            "iso_code": "ASA",
+                            "flag": "ASA",
+                            "continent": {
+                                "code": "oceania",
+                                "name": "Oceania"
+                            }
+                        }
+                    }
+                ],
+                "candidate": false
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "senior",
+                "u20",
+                "u17"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww",
+                "bw"
+            ],
+            "sport_group": [
+                "olympic",
+                "beach"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "available_uwwplus": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "51247ad6-92fd-40f6-84a2-f2a6328c7edd",
+            "nid": 14477,
+            "title": "Senior Pan-American Championships",
+            "slug": "senior-pan-american-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-02-24T00:00:00.000Z",
+                "end": "2028-02-27T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "2923f035-7b05-4b05-a94b-c55db231fea2",
+            "nid": 14478,
+            "title": "Senior European Championships",
+            "slug": "senior-european-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-02-28T00:00:00.000Z",
+                "end": "2028-03-05T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "f8bcd08e-82f1-4585-90bd-4ac947f16737",
+            "nid": 14479,
+            "title": "Senior Asian Championships",
+            "slug": "senior-asian-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-03-06T00:00:00.000Z",
+                "end": "2028-03-12T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "2f7d3773-3a83-4bb3-88ed-a914c9f8e722",
+            "nid": 14480,
+            "title": "Senior, U20 & U17 African Championships",
+            "slug": "senior-u20-u17-african-championships",
+            "teasing": "",
+            "date": {
+                "start": "2028-03-14T00:00:00.000Z",
+                "end": "2028-03-19T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Oran",
+                        "country": {
+                            "name": "Algeria",
+                            "ioc_code": "ALG",
+                            "iso_code": "ALG",
+                            "flag": "ALG",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "senior",
+                "u20",
+                "u17"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "6bf89d80-62d4-45c9-8bd0-0255d19e3068",
+            "nid": 14481,
+            "title": "African & Oceania OG Qualifier",
+            "slug": "african-oceania-og-qualifier-0",
+            "teasing": "",
+            "date": {
+                "start": "2028-03-24T00:00:00.000Z",
+                "end": "2028-03-26T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Oran",
+                        "country": {
+                            "name": "Algeria",
+                            "ioc_code": "ALG",
+                            "iso_code": "ALG",
+                            "flag": "ALG",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "olympic-qualifying-tournament",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "corporate",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "db4ddf9f-a4b7-4839-854c-73c2ee8569bb",
+            "nid": 14482,
+            "title": "Pan-American OG Qualifier",
+            "slug": "pan-american-og-qualifier-0",
+            "teasing": "",
+            "date": {
+                "start": "2028-03-31T00:00:00.000Z",
+                "end": "2028-04-02T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "olympic-qualifying-tournament",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "corporate",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "3b534c7c-4a3e-4eea-95e3-53a74bff4207",
+            "nid": 14483,
+            "title": "European OG Qualifier",
+            "slug": "european-og-qualifier-1",
+            "teasing": "",
+            "date": {
+                "start": "2028-04-07T00:00:00.000Z",
+                "end": "2028-04-09T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Batumi",
+                        "country": {
+                            "name": "Georgia",
+                            "ioc_code": "GEO",
+                            "iso_code": "GEO",
+                            "flag": "GEO",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "olympic-qualifying-tournament",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "corporate",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "70319987-663a-4c9f-a325-a6a649f38348",
+            "nid": 14484,
+            "title": "Asian OG Qualifier",
+            "slug": "asian-og-qualifier-1",
+            "teasing": "",
+            "date": {
+                "start": "2028-04-14T00:00:00.000Z",
+                "end": "2028-04-16T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Astana",
+                        "country": {
+                            "name": "Kazakhstan",
+                            "ioc_code": "KAZ",
+                            "iso_code": "KAZ",
+                            "flag": "KAZ",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Bishkek",
+                        "country": {
+                            "name": "Kyrgyzstan",
+                            "ioc_code": "KGZ",
+                            "iso_code": "KGZ",
+                            "flag": "KGZ",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        },
+                        "cover": {
+                            "type": "media--image",
+                            "image": {
+                                "type": "file--image",
+                                "url": {
+                                    "max_2600_16_9": "https://cdn.uww.org/styles/max_2600_16_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=cWLQUS_o",
+                                    "max_2600_3_2": "https://cms.uww.org/s3/files/styles/max_2600_3_2/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=3cb9a743&itok=esgJk3TF",
+                                    "large_square": "https://cms.uww.org/s3/files/styles/large_square/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=f8b374d2&itok=FP5Y0neU",
+                                    "max_1300x1300": "https://cdn.uww.org/styles/max_1300x1300/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=EzPPPKCN",
+                                    "max_1300_16_9": "https://cdn.uww.org/styles/max_1300_16_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=50BtRELk",
+                                    "max_1300_19_9": "https://cdn.uww.org/styles/max_1300_19_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=P4AG-m2Q",
+                                    "max_1300_2_3": "https://cdn.uww.org/styles/max_1300_2_3/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=cUIpJo6V",
+                                    "max_1300_3_2": "https://cms.uww.org/s3/files/styles/max_1300_3_2/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=3cb9a743&itok=Gw_s5AQf",
+                                    "max_1300_3_4": "https://cdn.uww.org/styles/max_1300_3_4/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=bvQiW_mv",
+                                    "max_1300_4_5": "https://cdn.uww.org/styles/max_1300_4_5/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=fKydeSZ0",
+                                    "max_1300_9_16": "https://cms.uww.org/s3/files/styles/max_1300_9_16/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=c5b8af76&itok=Rv1Jyykj",
+                                    "max_2600x2600": "https://cdn.uww.org/styles/max_2600x2600/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=nZiUD5yd",
+                                    "max_2600_19_9": "https://cdn.uww.org/styles/max_2600_19_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=s_KgjZQE",
+                                    "max_2600_2_3": "https://cdn.uww.org/styles/max_2600_2_3/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=YaLjKxum",
+                                    "max_2600_3_4": "https://cdn.uww.org/styles/max_2600_3_4/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=DcJL78MI",
+                                    "max_2600_4_5": "https://cdn.uww.org/styles/max_2600_4_5/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=0TIOkhq-",
+                                    "max_2600_9_16": "https://cms.uww.org/s3/files/styles/max_2600_9_16/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=c5b8af76&itok=ktEDOWCd",
+                                    "max_325x325": "https://cdn.uww.org/styles/max_325x325/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=Gkm-ZxLa",
+                                    "max_325_16_9": "https://cdn.uww.org/styles/max_325_16_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=PozmIPrG",
+                                    "max_325_19_9": "https://cdn.uww.org/styles/max_325_19_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=cfm8TH0J",
+                                    "max_325_2_3": "https://cdn.uww.org/styles/max_325_2_3/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=ZeKmoRfE",
+                                    "max_325_3_2": "https://cms.uww.org/s3/files/styles/max_325_3_2/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=3cb9a743&itok=tGsaFhMz",
+                                    "max_325_3_4": "https://cdn.uww.org/styles/max_325_3_4/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=x_ui8oW0",
+                                    "max_325_4_5": "https://cdn.uww.org/styles/max_325_4_5/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=NolF5jrr",
+                                    "max_325_9_16": "https://cms.uww.org/s3/files/styles/max_325_9_16/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=c5b8af76&itok=D9qyU6i6",
+                                    "max_650x650": "https://cdn.uww.org/styles/max_650x650/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=FQ8jEzRV",
+                                    "max_650_16_9": "https://cdn.uww.org/styles/max_650_16_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=71DdvlBa",
+                                    "max_650_19_9": "https://cdn.uww.org/styles/max_650_19_9/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=Nk_uHPHW",
+                                    "max_650_2_3": "https://cdn.uww.org/styles/max_650_2_3/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=WIv2qjeE",
+                                    "max_650_3_2": "https://cms.uww.org/s3/files/styles/max_650_3_2/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=3cb9a743&itok=R3HQCWAO",
+                                    "max_650_3_4": "https://cdn.uww.org/styles/max_650_3_4/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=yMBsFfUA",
+                                    "max_650_4_5": "https://cdn.uww.org/styles/max_650_4_5/public/2026-02/bishkek-kyrgyzstan-5.jpg?itok=EUEVgF5p",
+                                    "max_650_9_16": "https://cms.uww.org/s3/files/styles/max_650_9_16/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=c5b8af76&itok=sKi5NWbb",
+                                    "thumbnail_square": "https://cms.uww.org/s3/files/styles/thumbnail_square/public/2026-02/bishkek-kyrgyzstan-5.jpg?h=f8b374d2&itok=HboDkQmW"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "name": "Tashkent",
+                        "country": {
+                            "name": "Uzbekistan",
+                            "ioc_code": "UZB",
+                            "iso_code": "UZB",
+                            "flag": "UZB",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "olympic-qualifying-tournament",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "corporate",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "63061f8d-2864-412e-9128-2773665e6d46",
+            "nid": 14485,
+            "title": "U23 European Championships",
+            "slug": "u23-european-championships-6",
+            "teasing": "",
+            "date": {
+                "start": "2028-04-24T00:00:00.000Z",
+                "end": "2028-04-30T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u23"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "64a75eef-d6fe-40b6-9e03-bff82d2cb16c",
+            "nid": 14737,
+            "title": "U23 Pan-American Championships",
+            "slug": "u23-pan-american-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-05-04T00:00:00.000Z",
+                "end": "2028-05-06T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": false
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u23"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "7b8df570-ae8c-420d-8ec2-c640e4faacdd",
+            "nid": 14738,
+            "title": "Senior Beach Wrestling Pan-American Championships",
+            "slug": "senior-beach-wrestling-pan-american-championships-1",
+            "teasing": "",
+            "date": {
+                "start": "2028-05-07T00:00:00.000Z",
+                "end": "2028-05-07T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": false
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "bw"
+            ],
+            "sport_group": [
+                "beach"
+            ],
+            "branding": "beach-wrestling",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "c5d71bd7-aa14-4dd8-b983-dbf28ebe722a",
+            "nid": 14486,
+            "title": "World OG Qualifier",
+            "slug": "world-og-qualifier-1",
+            "teasing": "",
+            "date": {
+                "start": "2028-05-18T00:00:00.000Z",
+                "end": "2028-05-21T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "olympic-qualifying-tournament",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "corporate",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "3be06ba7-7b06-4c02-900b-a2f68138c9eb",
+            "nid": 14487,
+            "title": "U15 & U20 Asian Championships",
+            "slug": "u15-u20-asian-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-05-27T00:00:00.000Z",
+                "end": "2028-06-04T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u15",
+                "u20"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "ced4f31e-a349-4d95-ace6-72efe1ce9bd8",
+            "nid": 14488,
+            "title": "U20 European Championships",
+            "slug": "u20-european-championships-2",
+            "teasing": "",
+            "date": {
+                "start": "2028-06-05T00:00:00.000Z",
+                "end": "2028-06-11T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Alexandroupoli",
+                        "country": {
+                            "name": "Greece",
+                            "ioc_code": "GRE",
+                            "iso_code": "GRE",
+                            "flag": "GRE",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u20"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "f1fa21c1-4cb3-4d0c-996f-0fd5ec1b42a4",
+            "nid": 14489,
+            "title": "U20 Pan-American Championships",
+            "slug": "u20-pan-american-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-06-15T00:00:00.000Z",
+                "end": "2028-06-17T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Lima",
+                        "country": {
+                            "name": "Peru",
+                            "ioc_code": "PER",
+                            "iso_code": "PER",
+                            "flag": "PER",
+                            "continent": {
+                                "code": "panamerica",
+                                "name": "Pan-America"
+                            }
+                        },
+                        "cover": {
+                            "type": "media--image",
+                            "image": {
+                                "type": "file--image",
+                                "url": {
+                                    "max_2600_16_9": "https://cdn.uww.org/styles/max_2600_16_9/public/2025-06/lima.png?itok=IbxckcQ-",
+                                    "max_2600_3_2": "https://cdn.uww.org/styles/max_2600_3_2/public/2025-06/lima.png?itok=HPzsun4C",
+                                    "large_square": "https://cdn.uww.org/styles/large_square/public/2025-06/lima.png?itok=50wYBdBq",
+                                    "max_1300x1300": "https://cdn.uww.org/styles/max_1300x1300/public/2025-06/lima.png?itok=iKvIih29",
+                                    "max_1300_16_9": "https://cdn.uww.org/styles/max_1300_16_9/public/2025-06/lima.png?itok=97-X9Uuz",
+                                    "max_1300_19_9": "https://cdn.uww.org/styles/max_1300_19_9/public/2025-06/lima.png?itok=j-g67OuX",
+                                    "max_1300_2_3": "https://cdn.uww.org/styles/max_1300_2_3/public/2025-06/lima.png?itok=5zavdFBr",
+                                    "max_1300_3_2": "https://cdn.uww.org/styles/max_1300_3_2/public/2025-06/lima.png?itok=s_wzy3dC",
+                                    "max_1300_3_4": "https://cdn.uww.org/styles/max_1300_3_4/public/2025-06/lima.png?itok=4As2n_uc",
+                                    "max_1300_4_5": "https://cdn.uww.org/styles/max_1300_4_5/public/2025-06/lima.png?itok=hore2-Hv",
+                                    "max_1300_9_16": "https://cdn.uww.org/styles/max_1300_9_16/public/2025-06/lima.png?itok=vC_px21x",
+                                    "max_2600x2600": "https://cdn.uww.org/styles/max_2600x2600/public/2025-06/lima.png?itok=rEpf2rl5",
+                                    "max_2600_19_9": "https://cdn.uww.org/styles/max_2600_19_9/public/2025-06/lima.png?itok=va_dY82n",
+                                    "max_2600_2_3": "https://cdn.uww.org/styles/max_2600_2_3/public/2025-06/lima.png?itok=p8gxTF6m",
+                                    "max_2600_3_4": "https://cdn.uww.org/styles/max_2600_3_4/public/2025-06/lima.png?itok=D3u-tpb-",
+                                    "max_2600_4_5": "https://cdn.uww.org/styles/max_2600_4_5/public/2025-06/lima.png?itok=wrZ6armg",
+                                    "max_2600_9_16": "https://cdn.uww.org/styles/max_2600_9_16/public/2025-06/lima.png?itok=p8T6H-cV",
+                                    "max_325x325": "https://cdn.uww.org/styles/max_325x325/public/2025-06/lima.png?itok=2ERLFv2v",
+                                    "max_325_16_9": "https://cdn.uww.org/styles/max_325_16_9/public/2025-06/lima.png?itok=XuePhhEp",
+                                    "max_325_19_9": "https://cdn.uww.org/styles/max_325_19_9/public/2025-06/lima.png?itok=PP0RoEw5",
+                                    "max_325_2_3": "https://cdn.uww.org/styles/max_325_2_3/public/2025-06/lima.png?itok=OeT7tPU_",
+                                    "max_325_3_2": "https://cdn.uww.org/styles/max_325_3_2/public/2025-06/lima.png?itok=AbS5Gl27",
+                                    "max_325_3_4": "https://cdn.uww.org/styles/max_325_3_4/public/2025-06/lima.png?itok=lMeSOrNq",
+                                    "max_325_4_5": "https://cdn.uww.org/styles/max_325_4_5/public/2025-06/lima.png?itok=KWYP8_MZ",
+                                    "max_325_9_16": "https://cdn.uww.org/styles/max_325_9_16/public/2025-06/lima.png?itok=ZQGO9GSA",
+                                    "max_650x650": "https://cdn.uww.org/styles/max_650x650/public/2025-06/lima.png?itok=4_Kq4e8z",
+                                    "max_650_16_9": "https://cdn.uww.org/styles/max_650_16_9/public/2025-06/lima.png?itok=thzDvIdx",
+                                    "max_650_19_9": "https://cdn.uww.org/styles/max_650_19_9/public/2025-06/lima.png?itok=9iNuCCsP",
+                                    "max_650_2_3": "https://cdn.uww.org/styles/max_650_2_3/public/2025-06/lima.png?itok=qhpNgYVt",
+                                    "max_650_3_2": "https://cdn.uww.org/styles/max_650_3_2/public/2025-06/lima.png?itok=8JBJWlrS",
+                                    "max_650_3_4": "https://cdn.uww.org/styles/max_650_3_4/public/2025-06/lima.png?itok=Wq84a_RD",
+                                    "max_650_4_5": "https://cdn.uww.org/styles/max_650_4_5/public/2025-06/lima.png?itok=xabRMz3F",
+                                    "max_650_9_16": "https://cdn.uww.org/styles/max_650_9_16/public/2025-06/lima.png?itok=S10K-gXD",
+                                    "thumbnail_square": "https://cdn.uww.org/styles/thumbnail_square/public/2025-06/lima.png?itok=WuRX0wUT"
+                                }
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u20"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "64c29b2b-e482-4d06-846e-6c87b8cc25dc",
+            "nid": 14493,
+            "title": "U20 Beach Wrestling Pan-American Championships",
+            "slug": "u20-beach-wrestling-pan-american-championships",
+            "teasing": "",
+            "date": {
+                "start": "2028-06-18T00:00:00.000Z",
+                "end": "2028-06-18T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u20"
+            ],
+            "sport": [
+                "bw"
+            ],
+            "sport_group": [
+                "beach"
+            ],
+            "branding": "beach-wrestling",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "c757f332-a8e9-4565-a934-4fef0f5960f7",
+            "nid": 14490,
+            "title": "U17 & U23 Asian Championships",
+            "slug": "u17-u23-asian-championships-1",
+            "teasing": "",
+            "date": {
+                "start": "2028-06-24T00:00:00.000Z",
+                "end": "2028-07-02T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u17",
+                "u23"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "8dfc1d17-576a-4609-a1f3-5a715a1995fc",
+            "nid": 14491,
+            "title": "U17 Pan-American Championships",
+            "slug": "u17-pan-american-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-06-29T00:00:00.000Z",
+                "end": "2028-07-01T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u17"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "881fc37a-5fda-4580-a0d2-dafd6622b366",
+            "nid": 14492,
+            "title": "U17 Beach Wrestling Pan-American Championships",
+            "slug": "u17-beach-wrestling-pan-american-championships",
+            "teasing": "",
+            "date": {
+                "start": "2028-07-02T00:00:00.000Z",
+                "end": "2028-07-02T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u17"
+            ],
+            "sport": [
+                "bw"
+            ],
+            "sport_group": [
+                "beach"
+            ],
+            "branding": "beach-wrestling",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "a5f07539-1837-47a5-a6d0-15bb3a88499b",
+            "nid": 14494,
+            "title": "U17 European Championships",
+            "slug": "u17-european-championships-2",
+            "teasing": "",
+            "date": {
+                "start": "2028-07-10T00:00:00.000Z",
+                "end": "2028-07-16T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Alexandroupoli",
+                        "country": {
+                            "name": "Greece",
+                            "ioc_code": "GRE",
+                            "iso_code": "GRE",
+                            "flag": "GRE",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "continental-championships",
+            "age": [
+                "u17"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "continental-championships",
+            "featured": false,
+            "is_live": false,
+            "available_uwwplus": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "cca4c647-9cfd-460d-b6ea-eaa7bee97d25",
+            "nid": 14495,
+            "title": "Los Angeles 2028",
+            "slug": "los-angeles-2028",
+            "teasing": "",
+            "date": {
+                "start": "2028-07-24T00:00:00.000Z",
+                "end": "2028-07-30T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Los Angeles",
+                        "country": {
+                            "name": "United States",
+                            "ioc_code": "USA",
+                            "iso_code": "USA",
+                            "flag": "USA",
+                            "continent": {
+                                "code": "panamerica",
+                                "name": "Pan-America"
+                            }
+                        }
+                    }
+                ],
+                "candidate": false
+            },
+            "event_type": "olympic-games",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "corporate",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "78eb001b-0385-43f8-850e-9deba2ea9ae1",
+            "nid": 14496,
+            "title": "U20 World Championships",
+            "slug": "u20-world-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-08-07T00:00:00.000Z",
+                "end": "2028-08-13T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Athens",
+                        "country": {
+                            "name": "Greece",
+                            "ioc_code": "GRE",
+                            "iso_code": "GRE",
+                            "flag": "GRE",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Amman",
+                        "country": {
+                            "name": "Jordan",
+                            "ioc_code": "JOR",
+                            "iso_code": "JOR",
+                            "flag": "JOR",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Brasov",
+                        "country": {
+                            "name": "Romania",
+                            "ioc_code": "ROU",
+                            "iso_code": "ROU",
+                            "flag": "ROU",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "world-championships",
+            "age": [
+                "u20"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "world-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "50f9f394-fbdb-4eb7-9591-a2004275fc6c",
+            "nid": 14497,
+            "title": "U23 World Championships",
+            "slug": "u23-world-championships-4",
+            "teasing": "",
+            "date": {
+                "start": "2028-08-21T00:00:00.000Z",
+                "end": "2028-08-27T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Athens",
+                        "country": {
+                            "name": "Greece",
+                            "ioc_code": "GRE",
+                            "iso_code": "GRE",
+                            "flag": "GRE",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Amman",
+                        "country": {
+                            "name": "Jordan",
+                            "ioc_code": "JOR",
+                            "iso_code": "JOR",
+                            "flag": "JOR",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "world-championships",
+            "age": [
+                "u23"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "world-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "b808406c-dc06-4df7-bb2c-4d26f3fda205",
+            "nid": 14498,
+            "title": "U17 World Championships",
+            "slug": "u17-world-championships-3",
+            "teasing": "",
+            "date": {
+                "start": "2028-09-04T00:00:00.000Z",
+                "end": "2028-09-10T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Alexandria",
+                        "country": {
+                            "name": "Egypt",
+                            "ioc_code": "EGY",
+                            "iso_code": "EGY",
+                            "flag": "EGY",
+                            "continent": {
+                                "code": "africa",
+                                "name": "Africa"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Athens",
+                        "country": {
+                            "name": "Greece",
+                            "ioc_code": "GRE",
+                            "iso_code": "GRE",
+                            "flag": "GRE",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "world-championships",
+            "age": [
+                "u17"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "world-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "91c47dba-4a4d-42f0-bebf-6e9a04585186",
+            "nid": 14499,
+            "title": "Senior Non-Olympic World Championships",
+            "slug": "senior-non-olympic-world-championships",
+            "teasing": "",
+            "date": {
+                "start": "2028-09-21T00:00:00.000Z",
+                "end": "2028-09-24T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Amman",
+                        "country": {
+                            "name": "Jordan",
+                            "ioc_code": "JOR",
+                            "iso_code": "JOR",
+                            "flag": "JOR",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "world-championships",
+            "age": [
+                "senior"
+            ],
+            "sport": [
+                "fs",
+                "gr",
+                "ww"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "world-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        },
+        {
+            "type": "node--event",
+            "id": "e4c6fe83-eb55-400f-90c4-1693befd1b92",
+            "nid": 14500,
+            "title": "Veteran World Championships",
+            "slug": "veteran-world-championships-2",
+            "teasing": "",
+            "date": {
+                "start": "2028-09-26T00:00:00.000Z",
+                "end": "2028-10-01T00:00:00.000Z"
+            },
+            "location": {
+                "city": [
+                    {
+                        "name": "Athens",
+                        "country": {
+                            "name": "Greece",
+                            "ioc_code": "GRE",
+                            "iso_code": "GRE",
+                            "flag": "GRE",
+                            "continent": {
+                                "code": "europe",
+                                "name": "Europe"
+                            }
+                        }
+                    },
+                    {
+                        "name": "Ulaanbaatar",
+                        "country": {
+                            "name": "Mongolia",
+                            "ioc_code": "MGL",
+                            "iso_code": "MGL",
+                            "flag": "MGL",
+                            "continent": {
+                                "code": "asia",
+                                "name": "Asia"
+                            }
+                        },
+                        "cover": {
+                            "type": "media--image",
+                            "image": {
+                                "type": "file--image",
+                                "url": {
+                                    "max_2600_16_9": "https://cdn.uww.org/styles/max_2600_16_9/public/2025-06/gallery_ub.jpg?itok=ur0SHXOz",
+                                    "max_2600_3_2": "https://cdn.uww.org/styles/max_2600_3_2/public/2025-06/gallery_ub.jpg?itok=gsWxYSCj",
+                                    "large_square": "https://cms.uww.org/s3/files/styles/large_square/public/2025-06/gallery_ub.jpg?h=abe8f41f&itok=eu6fO2Vr",
+                                    "max_1300x1300": "https://cdn.uww.org/styles/max_1300x1300/public/2025-06/gallery_ub.jpg?itok=j113Ts1T",
+                                    "max_1300_16_9": "https://cdn.uww.org/styles/max_1300_16_9/public/2025-06/gallery_ub.jpg?itok=efI6NuiL",
+                                    "max_1300_19_9": "https://cdn.uww.org/styles/max_1300_19_9/public/2025-06/gallery_ub.jpg?itok=8bBXQIIU",
+                                    "max_1300_2_3": "https://cdn.uww.org/styles/max_1300_2_3/public/2025-06/gallery_ub.jpg?itok=TxL0IWB5",
+                                    "max_1300_3_2": "https://cdn.uww.org/styles/max_1300_3_2/public/2025-06/gallery_ub.jpg?itok=VFGTf575",
+                                    "max_1300_3_4": "https://cdn.uww.org/styles/max_1300_3_4/public/2025-06/gallery_ub.jpg?itok=FQyfrc8U",
+                                    "max_1300_4_5": "https://cdn.uww.org/styles/max_1300_4_5/public/2025-06/gallery_ub.jpg?itok=NQpbf2M9",
+                                    "max_1300_9_16": "https://cms.uww.org/s3/files/styles/max_1300_9_16/public/2025-06/gallery_ub.jpg?h=eecd8ecc&itok=ov9am55w",
+                                    "max_2600x2600": "https://cdn.uww.org/styles/max_2600x2600/public/2025-06/gallery_ub.jpg?itok=0QxiT2mt",
+                                    "max_2600_19_9": "https://cdn.uww.org/styles/max_2600_19_9/public/2025-06/gallery_ub.jpg?itok=MJtG5kDi",
+                                    "max_2600_2_3": "https://cdn.uww.org/styles/max_2600_2_3/public/2025-06/gallery_ub.jpg?itok=crP5KbJH",
+                                    "max_2600_3_4": "https://cdn.uww.org/styles/max_2600_3_4/public/2025-06/gallery_ub.jpg?itok=7Mz8CSch",
+                                    "max_2600_4_5": "https://cdn.uww.org/styles/max_2600_4_5/public/2025-06/gallery_ub.jpg?itok=0lzvHTSf",
+                                    "max_2600_9_16": "https://cms.uww.org/s3/files/styles/max_2600_9_16/public/2025-06/gallery_ub.jpg?h=eecd8ecc&itok=nXVCFO9G",
+                                    "max_325x325": "https://cdn.uww.org/styles/max_325x325/public/2025-06/gallery_ub.jpg?itok=bsHJLO_g",
+                                    "max_325_16_9": "https://cdn.uww.org/styles/max_325_16_9/public/2025-06/gallery_ub.jpg?itok=z7npUj3M",
+                                    "max_325_19_9": "https://cdn.uww.org/styles/max_325_19_9/public/2025-06/gallery_ub.jpg?itok=HHLCUTMy",
+                                    "max_325_2_3": "https://cdn.uww.org/styles/max_325_2_3/public/2025-06/gallery_ub.jpg?itok=vz0UUBMc",
+                                    "max_325_3_2": "https://cdn.uww.org/styles/max_325_3_2/public/2025-06/gallery_ub.jpg?itok=ObyNYzoE",
+                                    "max_325_3_4": "https://cdn.uww.org/styles/max_325_3_4/public/2025-06/gallery_ub.jpg?itok=QAxUJTO1",
+                                    "max_325_4_5": "https://cdn.uww.org/styles/max_325_4_5/public/2025-06/gallery_ub.jpg?itok=K22qDX9N",
+                                    "max_325_9_16": "https://cms.uww.org/s3/files/styles/max_325_9_16/public/2025-06/gallery_ub.jpg?h=eecd8ecc&itok=O_QbEHay",
+                                    "max_650x650": "https://cdn.uww.org/styles/max_650x650/public/2025-06/gallery_ub.jpg?itok=F4tl-vQS",
+                                    "max_650_16_9": "https://cdn.uww.org/styles/max_650_16_9/public/2025-06/gallery_ub.jpg?itok=3-hguSfA",
+                                    "max_650_19_9": "https://cdn.uww.org/styles/max_650_19_9/public/2025-06/gallery_ub.jpg?itok=7Vhj47yC",
+                                    "max_650_2_3": "https://cdn.uww.org/styles/max_650_2_3/public/2025-06/gallery_ub.jpg?itok=TcQfqtDp",
+                                    "max_650_3_2": "https://cdn.uww.org/styles/max_650_3_2/public/2025-06/gallery_ub.jpg?itok=yOrrj7cV",
+                                    "max_650_3_4": "https://cdn.uww.org/styles/max_650_3_4/public/2025-06/gallery_ub.jpg?itok=2E-FLfbV",
+                                    "max_650_4_5": "https://cdn.uww.org/styles/max_650_4_5/public/2025-06/gallery_ub.jpg?itok=NWu7ZgMe",
+                                    "max_650_9_16": "https://cms.uww.org/s3/files/styles/max_650_9_16/public/2025-06/gallery_ub.jpg?h=eecd8ecc&itok=M_-EB92F",
+                                    "thumbnail_square": "https://cms.uww.org/s3/files/styles/thumbnail_square/public/2025-06/gallery_ub.jpg?h=abe8f41f&itok=bg_gNk68"
+                                }
+                            }
+                        }
+                    }
+                ],
+                "candidate": true
+            },
+            "event_type": "world-championships",
+            "age": [
+                "veterans"
+            ],
+            "sport": [
+                "fs",
+                "gr"
+            ],
+            "sport_group": [
+                "olympic"
+            ],
+            "branding": "world-championships",
+            "featured": false,
+            "is_live": false,
+            "streaming_available": false
+        }
+    ]
+}
