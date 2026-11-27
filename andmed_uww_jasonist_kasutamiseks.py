@@ -10,10 +10,10 @@ PAEVAD = ["E", "T", "K", "N", "R", "L", "P"]
 
 
 def parsi(tekst):
-    return datetime.fromisoformat(tekst[:10])
+    return datetime.fromisoformat(tekst[:10]) # võtab 10 esimest märki (kellaaeg jääb välja)
 
 
-def toimumisaeg(algus_tekst, lopp_tekst):
+def toimumisaeg(algus_tekst, lopp_tekst): # muudab kuupävad tekstilisemaks
     algus, lopp = parsi(algus_tekst), parsi(lopp_tekst)
     a_kuu = KUUD[algus.month - 1]
     l_kuu = KUUD[lopp.month - 1]
@@ -24,7 +24,7 @@ def toimumisaeg(algus_tekst, lopp_tekst):
     return f"{algus.day}. {a_kuu} - {lopp.day}. {l_kuu}"
 
 
-def paevad(algus_tekst, lopp_tekst):
+def paevad(algus_tekst, lopp_tekst): # annab nädalapäevad
     algus, lopp = parsi(algus_tekst), parsi(lopp_tekst)
     if algus == lopp:
         return PAEVAD[algus.weekday()]
@@ -46,6 +46,7 @@ def sobiv_nimi(sundmus):
 
 
 def koosta(sundmus):
+    # paneb ürituse kokku sõnastikuks; võti on ürit. nimi, väärtused päevad, aeg, asukoht ja liik
     linnad = sundmus["location"]["city"]
     if linnad:
         asukoht = "; ".join(f"{l['name']}, {l['country']['name']}" for l in linnad)
@@ -62,12 +63,12 @@ def koosta(sundmus):
     }
 
 
-valitud = [s for s in andmed["json"] if on_euroopas(s) or sobiv_nimi(s)]
+valitud = [s for s in andmed["json"] if on_euroopas(s) or sobiv_nimi(s)] # üritused käiakse läbi, alles jäävad need, mis on Euroopas või mille nimes on "world" või "european"
 valitud.sort(key=lambda s: s["date"]["start"])  # ISO-kuupäevad sorteeruvad tähestikuliselt õigesti
 
-sundmused = [koosta(s) for s in valitud]
+sundmused = [koosta(s) for s in valitud] # paneb ürituste sõnastikud kokku järjendisse
 
-# -- See osa on ainult kontrollimiseks välja prinditud, hiljem võib eemaldada
+# -- see osa on ainult kontrollimiseks välja prinditud, hiljem võib eemaldada
 for yksus in sundmused:
     for nimi, info in yksus.items():
         print(f"{info['paevad']} {info['aeg']} | {nimi} | {info['asukoht']} | {info['liik']}")
