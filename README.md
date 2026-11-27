@@ -8,12 +8,11 @@ Liina Press, Age Sild, Kristjan Okas
 ## Programmi töö selgitus
 Mida programm teeb?</br>
 
-
-
 Milliseid vahendeid vajab?</br>
 * Konkreetse aasta rahvusvaheliste võistluste .json fail uww.org lehelt.
 * Eelmise aasta sündmuste .xslx fail, mis annab Eesti ürituste sisendi uueks aastaks.
 * import json
 * from datetime import datetime
-* from openpyxl import load_workbook
+* from openpyxl import load_workbook</br>
+
 Kuidas käivitada ja kasutada?</br>
