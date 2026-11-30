@@ -45,6 +45,11 @@ def sobiv_nimi(sundmus):
     return "world" in nimi or "european" in nimi
 
 
+def sobiv_tyyp(sundmus):
+    # 3. tingimus: võistluste tüüp on olympic-games või world-championships
+    tyyp = sundmus["event_type"].lower()
+    return "olympic-games" in tyyp or "world-championships" in tyyp
+
 def koosta(sundmus):
     # paneb ürituse kokku sõnastikuks; võti on ürit. nimi, väärtused päevad, aeg, asukoht ja liik
     linnad = sundmus["location"]["city"]
@@ -63,7 +68,7 @@ def koosta(sundmus):
     }
 
 
-valitud = [s for s in andmed["json"] if on_euroopas(s) or sobiv_nimi(s)] # üritused käiakse läbi, alles jäävad need, mis on Euroopas või mille nimes on "world" või "european"
+valitud = [s for s in andmed["json"] if on_euroopas(s) or sobiv_nimi(s) or sobiv_tyyp(s)] # üritused käiakse läbi, alles jäävad need, mis on Euroopas või mille nimes on "world" või "european" või mille tüüp on sobiv.
 valitud.sort(key=lambda s: s["date"]["start"])  # ISO-kuupäevad sorteeruvad tähestikuliselt õigesti
 
 sundmused = [koosta(s) for s in valitud] # paneb ürituste sõnastikud kokku järjendisse
