@@ -1,0 +1,16 @@
+import requests
+
+url = "https://uwworg-api.uww.org/rpc/v1/event/calendar"
+headers = {
+    "Content-Type": "application/json",
+    "Accept": "application/json",
+    "User-Agent": "Mozilla/5.0"
+}
+# Replace this dictionary with the exact payload seen in DevTools
+payload = {
+    "year": 2026
+}
+
+response = requests.post(url, json=payload, headers=headers)
+print(response.status_code)
+print(response.json())
