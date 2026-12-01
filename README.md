@@ -7,7 +7,7 @@ Liina Press, Age Sild, Kristjan Okas
 
 ## Programmi töö selgitus
 Mida programm teeb?</br>
-* Programm avab käivitamisel dialoogiakna, kus küsib kasutajalt aastaaarvu, sisendfaili ja väljundfaili nime</br>
+* Programm loeb kahest erinevast failist (.json ja .xslx) maadluskalendri sündmused ja kirjutab sündmused uude exceli faili uueks kalendriks.</br>
 
 Milliseid vahendeid vajab?</br>
 * Konkreetse aasta rahvusvaheliste võistluste .json fail uww.org lehelt.
@@ -28,4 +28,4 @@ Milliseid vahendeid vajab?</br>
     * from tkinter import filedialog, messagebox
 
 Kuidas käivitada ja kasutada?</br>
-    TODO
+    * Programm avab käivitamisel dialoogiakna, kus küsib kasutajalt aastaaarvu, sisendfaili ja väljundfaili nime</br>
