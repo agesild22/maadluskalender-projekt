@@ -7,12 +7,25 @@ Liina Press, Age Sild, Kristjan Okas
 
 ## Programmi töö selgitus
 Mida programm teeb?</br>
+* Programm avab käivitamisel dialoogiakna, kus küsib kasutajalt aastaaarvu, sisendfaili ja väljundfaili nime</br>
 
 Milliseid vahendeid vajab?</br>
 * Konkreetse aasta rahvusvaheliste võistluste .json fail uww.org lehelt.
 * Eelmise aasta sündmuste .xslx fail, mis annab Eesti ürituste sisendi uueks aastaks.
-* import json
-* from datetime import datetime
-* from openpyxl import load_workbook</br>
+* Pythoni faili käivitamise tarkvara
+* Pythonis imporditakse:</br>
+
+    * import json
+    * import math
+    * from copy import copy
+    * from datetime import datetime
+
+    * from openpyxl import load_workbook
+    * from openpyxl.styles import Alignment
+
+    * import os
+    * import tkinter as tk
+    * from tkinter import filedialog, messagebox
 
 Kuidas käivitada ja kasutada?</br>
+    TODO
