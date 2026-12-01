@@ -1,0 +1,38 @@
+import tkinter as tk
+from tkinter import messagebox
+
+
+def kinnita():
+    aasta = aasta_sisestus.get().strip()
+    faili_nimi = faili_sisestus.get().strip()
+
+    if not aasta.isdigit() or len(aasta) != 4:
+        messagebox.showerror("Viga", "Sisesta aasta neljakohalise arvuna.")
+        return
+
+    if not faili_nimi:
+        messagebox.showerror("Viga", "Sisesta Exceli faili nimi.")
+        return
+
+    messagebox.showinfo(
+        "Sisestatud andmed",
+        f"Aasta: {aasta}\nExceli nimi: {faili_nimi}"
+    )
+
+
+aken = tk.Tk()
+aken.title("Andmete sisestamine")
+aken.geometry("360x180")
+aken.resizable(False, False)
+
+tk.Label(aken, text="Aasta:").pack(anchor="w", padx=20, pady=(20, 5))
+aasta_sisestus = tk.Entry(aken)
+aasta_sisestus.pack(fill="x", padx=20)
+
+tk.Label(aken, text="Exceli faili nimi:").pack(anchor="w", padx=20, pady=(12, 5))
+faili_sisestus = tk.Entry(aken)
+faili_sisestus.pack(fill="x", padx=20)
+
+tk.Button(aken, text="Kinnita", command=kinnita).pack(pady=15)
+
+aken.mainloop()
