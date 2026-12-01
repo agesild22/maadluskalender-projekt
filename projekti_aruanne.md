@@ -26,12 +26,12 @@ Esimese sammuna otsustasime luua programmi tuuma, mis suudab kätte saada vajali
 
 Teise sammuna tegime programmi osa, mille eesmärk oli kätte saada andmed Exceli failist. Edasi tegelesime programmide kokku tõstmise ja uude faili kirjutamisega. Tulemuse ühelaadsuse tagamiseks tuli programmi väljundit kompileerimise järel muuta, et kuupäevad ja toimumisajad vastaksid korrektselt ISO standardile ja spetsiifilisele mallile.
 
-Lõpuks programmeeriti kogu lahenduse ümber graafiline kasutajaliides (GUI), viidi osad tervikuks ning testiti töökindlust. Koodi ja funktsioonide täpsustamine käis iteratiivselt terve protsessi vältel.
+Lõpuks programmeeriti kogu lahenduse ümber graafiline kasutajaliides (GUI), viidi osad tervikuks ning testiti töökindlust. Koodi ja funktsioonide täpsustamine käis iteratiivselt terve protsessi vältel. Kõik algselt kirjutatud lahendused lõplikku koodi ei jõudnud.
 
 ---
 
 ## Milliseid AI vahendeid (nimetage) ja kuidas kasutasite?
-AI vahenditest kasutasime tasulist Claude (Sonnet) desktop-versiooni ja keeletoimetamiseks tasulist Google Gemini (Neon). AI-lt sai esmalt küsitud soovitusi, kuidas sellise ülesande lahendamisega alustada ja milliseid vahendeid kasutada (näiteks EML-i ebatraditsioonilise Exceli faili töötlemiseks soovitas AI `pandas`-e asemel pigem `openpyxl` teeki).
+AI vahenditest kasutasime tasuta Claude (Sonnet 5.5), tasulist Claude (Sonnet) desktop-versiooni ja keeletoimetamiseks tasulist Google Gemini (Neon). AI-lt sai esmalt küsitud soovitusi, kuidas sellise ülesande lahendamisega alustada ja milliseid vahendeid kasutada (näiteks EML-i ebatraditsioonilise Exceli faili töötlemiseks soovitas AI `pandas`-e asemel pigem `openpyxl` teeki). 
 
 Valitud ülesanne oli meie esmaste teadmiste taseme jaoks kohati üsna korralik väljakutse. Rasketes kohtades (eriti Exceli ridade/veergude ühendamiste ja stiilide kopeerimisega seotud koodi kirjutamisel) aitas AI olulisel määral kaasa. Claude abi sai kasutatud ka API päringute veatöötluse ehitamisel ja erinevate skriptide funktsioonide üheks terviklikuks programmiks integreerimisel.
 
@@ -79,7 +79,7 @@ Kasutatakse laialdaselt `if/elif/else` lauseid andmete valideerimisel, erijuhtud
 ## Ajakulu ja tööjaotus (kokkuvõte)
 
 Iga rühmaliikme ligikaudne ajakulu ja rollid:
-* **Age Sild (9 tundi):** Põhiline koodikirjutaja, andmetöötluse tuuma loomine ja andmestruktuuride haldus. Sisetestimise ja kasutajakogemuse tagasiside andmine.
+* **Age Sild (9 tundi):** Põhiline esialgse koodi kirjutaja, andmetöötluse tuuma loomine ja andmestruktuuride haldus. Sisetestimise ja kasutajakogemuse tagasiside andmine.
 * **Liina Press (9 tundi):** Infoallikate koondamine ja analüüs, GUI (graafilise kasutajaliidese) esialgse arhitektuuri kirjutamine.
 * **Kristjan Okas (8 tundi):** "Product manager" roll. Asendas manuaalsed failide sissesöötmised veebipäringutega (UWW API integratsioon), integreeris meeskonnaliikmete erinevad osad töötavaks tervikuks, tegeles testimise ja veaparandusega, viis Age tagasiside põhjal sisse muudatused programmi UX-käitumisse (dialoogid, väljumisprotsess).
 
