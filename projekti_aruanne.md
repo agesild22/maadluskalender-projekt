@@ -31,9 +31,9 @@ Lõpuks programmeeriti kogu lahenduse ümber graafiline kasutajaliides (GUI), vi
 ---
 
 ## Milliseid AI vahendeid (nimetage) ja kuidas kasutasite?
-AI vahenditest kasutasime tasuta Claude veebiversiooni ja muid keelemudeleid (LLMe). AI-lt sai esmalt küsitud soovitusi, kuidas sellise ülesande lahendamisega alustada ja milliseid vahendeid kasutada (näiteks EML-i ebatraditsioonilise Exceli faili töötlemiseks soovitas AI `pandas`-e asemel pigem `openpyxl` teeki).
+AI vahenditest kasutasime tasulist Claude (Sonnet) desktop-versiooni ja keeletoimetamiseks tasulist Google Gemini (Neon). AI-lt sai esmalt küsitud soovitusi, kuidas sellise ülesande lahendamisega alustada ja milliseid vahendeid kasutada (näiteks EML-i ebatraditsioonilise Exceli faili töötlemiseks soovitas AI `pandas`-e asemel pigem `openpyxl` teeki).
 
-Valitud ülesanne oli meie esmaste teadmiste taseme jaoks kohati üsna korralik pähkel. Rasketes kohtades (eriti Exceli ridade/veergude ühendamiste ja stiilide kopeerimisega seotud koodi kirjutamisel) aitas AI olulisel määral kaasa. AI abi sai kasutatud ka API päringute veatöötluse ehitamisel ja erinevate skriptide funktsioonide üheks terviklikuks programmiks integreerimisel.
+Valitud ülesanne oli meie esmaste teadmiste taseme jaoks kohati üsna korralik väljakutse. Rasketes kohtades (eriti Exceli ridade/veergude ühendamiste ja stiilide kopeerimisega seotud koodi kirjutamisel) aitas AI olulisel määral kaasa. Claude abi sai kasutatud ka API päringute veatöötluse ehitamisel ja erinevate skriptide funktsioonide üheks terviklikuks programmiks integreerimisel.
 
 ---
 
