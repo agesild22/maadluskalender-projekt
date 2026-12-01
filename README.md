@@ -28,4 +28,4 @@ Milliseid vahendeid vajab?</br>
     * from tkinter import filedialog, messagebox
 
 Kuidas käivitada ja kasutada?</br>
-    * Programm avab käivitamisel dialoogiakna, kus küsib kasutajalt aastaaarvu, sisendfaili ja väljundfaili nime</br>
+* Programm avab käivitamisel dialoogiakna, kus küsib kasutajalt aastaaarvu, sisendfaili ja väljundfaili nime</br>
